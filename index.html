@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stavia · Business overview</title>
+<link rel="stylesheet" href="style.css">
+<aside><div class="brand"><svg width="37" height="40" viewBox="0 0 40 42"><path fill="#246849" d="M20 41Q3 24 3 17a17 17 0 1 1 34 0q0 8-17 24"/><path stroke="white" stroke-linecap="round" stroke-width="3.5" d="M13 23v-5m7 5V13m7 10V9"/></svg>Stavia</div><nav></nav><footer></footer></aside>
+<div id="shade" onclick="document.body.classList.remove('open')"></div>
+<main><header><button class="mobile" onclick="document.body.classList.toggle('open')" aria-label="Menu"><i data-lucide="menu"></i></button><div class="greet"><h1 id="title"></h1><div id="subtitle"></div></div>
+<div class="filters"><label><i data-lucide="map-pin"></i><select aria-label="Location" id="locationFilter"></select></label><label><i data-lucide="calendar-days"></i><select aria-label="Period" id="period"><option value="30">Last 30 days</option><option value="7">Last 7 days</option><option value="90">Last 90 days</option></select></label></div>
+<button class="bell" aria-label="Notifications" onclick="alerts()"><i data-lucide="bell"></i></button><button onclick="settings()" aria-label="Profile"><img class="avatar" src="avatar.png"></button></header>
+<div id="content"></div></main>
+<dialog><div class="row"><h2 id="heading"></h2><button aria-label="Close" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div><div id="details"></div></dialog>
+<script src="icons.js"></script><script src="land.js"></script><script src="motion.js"></script><script src="app.js"></script></html>
